@@ -1,6 +1,6 @@
 cask "orchestra" do
-  version "0.51.1"
-  sha256 "8af33ed2394f36b93b74c4b032c38d27e01d27ed62c82f5e5ea58b9227d55555"
+  version "0.52.0"
+  sha256 "67b42ac99f6460cf49365de482f48a3d925faa78a4caa9d4f86a8a5d90500f52"
 
   url "https://github.com/theorchestradev/orchestra/releases/download/v#{version}/Orchestra-#{version}-macos-universal.dmg"
   name "Orchestra"
